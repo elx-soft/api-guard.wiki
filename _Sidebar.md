@@ -1,7 +1,7 @@
   * [[Introduction|Introduction]]
   * Fundamental
-    * [[How Http Server Works|HowHttpServerWorks]]
-    * [[How to Write Parser|HowParserWorks]]
+    * [[How http server works|HowHttpServerWorks]]
+    * [[How to write parser|HowToWriteParser]]
     * [[Conditional Failures|ConditionalFailuresExplained]]
     * [[Ordering|OrderingExplained]]
       * [[Creation|OrderingExplained#creation]]
