@@ -2,7 +2,7 @@
   * Fundamental
     * [[How http server works|HowHttpServerWorks]]
     * [[How to write parser|HowToWriteParser]]
-    * [[Conditional Failures|ConditionalFailuresExplained]]
+    * [[Protect against slow http attacks|ProtectAgainstSlowHttpAttacks]]
     * [[Ordering|OrderingExplained]]
       * [[Creation|OrderingExplained#creation]]
       * [[Chaining|OrderingExplained#chaining]]
